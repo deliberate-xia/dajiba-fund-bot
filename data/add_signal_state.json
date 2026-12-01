@@ -15,12 +15,11 @@
     "recent_low": 0.0
   },
   "017140": {
-    "fund_code": "017140",
-    "status": "idle",
-    "tier": 0,
-    "signal_since": "",
-    "reference_nav": 0.0,
-    "recent_low": 0.0
+    "status": "active",
+    "tier": 1,
+    "signal_since": "2026-12-01",
+    "reference_nav": 1.2306,
+    "recent_low": 1.1318
   },
   "003015": {
     "fund_code": "003015",
