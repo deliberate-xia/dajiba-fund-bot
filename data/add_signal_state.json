@@ -1,10 +1,10 @@
 {
   "018927": {
-    "status": "idle",
-    "tier": 0,
-    "signal_since": "",
-    "reference_nav": 0.0,
-    "recent_low": 0.0
+    "status": "active",
+    "tier": 1,
+    "signal_since": "2026-12-02",
+    "reference_nav": 1.0783,
+    "recent_low": 0.9795
   },
   "161725": {
     "fund_code": "161725",
@@ -16,9 +16,9 @@
   },
   "017140": {
     "status": "active",
-    "tier": 1,
+    "tier": 2,
     "signal_since": "2026-12-01",
-    "reference_nav": 1.2306,
+    "reference_nav": 1.2414,
     "recent_low": 1.1318
   },
   "003015": {
@@ -30,12 +30,11 @@
     "recent_low": 0.0
   },
   "040046": {
-    "fund_code": "040046",
-    "status": "idle",
-    "tier": 0,
-    "signal_since": "",
-    "reference_nav": 0.0,
-    "recent_low": 0.0
+    "status": "active",
+    "tier": 1,
+    "signal_since": "2026-12-02",
+    "reference_nav": 7.5499,
+    "recent_low": 6.8769
   },
   "017641": {
     "fund_code": "017641",
@@ -46,11 +45,10 @@
     "recent_low": 0.0
   },
   "270042": {
-    "fund_code": "270042",
-    "status": "idle",
-    "tier": 0,
-    "signal_since": "",
-    "reference_nav": 0.0,
-    "recent_low": 0.0
+    "status": "active",
+    "tier": 1,
+    "signal_since": "2026-12-02",
+    "reference_nav": 7.3825,
+    "recent_low": 6.8377
   }
 }
